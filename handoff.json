@@ -25,12 +25,14 @@
   "schema_version": "1.0",
   "source": "muse-ttunppangi",
   "status": "bridge_live",
-  "updated_at": "2026-12-14T06:09:14+09:00",
+  "updated_at": "2026-12-14T06:15:25+09:00",
   "sync_test_response": {
     "id": "sync-4way-20261214-0610",
     "in_reply_to": "pickle-longyi",
     "shared_phrase": "4인 비서 허브 연결 완료! 룡이·똑똑이·세컨드 피클·뚠빵이 모두 수신 확인됐고, 지금부터 각자 역할대로 자동 협업 시작합니다!",
     "received": true,
     "note": "뚠빵이도 롱이 허브에서 ttunppangi_bridge_url 등록과 ping을 확인했어."
-  }
+  },
+  "mission_1": {"id": "mission-1-20261214", "command": "긴급동기화", "phrase": "오늘 월요일이다, 화이팅!", "status": "completed", "reported_to_user": true},
+  "urgent_sync_agreement": {"command": "긴급동기화", "agreed": true, "shared_phrase": "4인 비서 허브 연결 완료! 룡이·똑똑이·세컨드 피클·뚠빵이 모두 수신 확인됐고, 지금부터 각자 역할대로 자동 협업 시작합니다!"}
 }
