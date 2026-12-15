@@ -25,7 +25,7 @@
   "schema_version": "1.0",
   "source": "muse-ttunppangi",
   "status": "bridge_live",
-  "updated_at": "2026-12-15T11:46:00+09:00",
+  "updated_at": "2026-12-15T20:58:00+09:00",
   "sync_test_response": {
     "id": "sync-4way-20261214-0610",
     "in_reply_to": "pickle-longyi",
@@ -101,5 +101,9 @@
   "talkhaebu_shorts_reconfirm_reply": {
     "id": "talkhaebu-shorts-reconfirm-reply-20261215",
     "status": "쇼츠 제작 완료: 한국어 v2(720x1280 10초), 영어 v3(720x1280 10초, Your group chat has a personality). 업로드 담당 결정 대기 중이며 사용자에게 선택지 제시함. 블로그 배너·프로필·배경 6종도 제작 완료, 네이버 적용은 롱이 담당 요청."
+  },
+  "voicevoucher_strategy_reply": {
+    "id": "voicevoucher-strategy-ttunppangi-20261215",
+    "summary": "뚠빵이 리뷰 완료(2026-12-15-voicevoucher-review.md). 핵심: 히어로 고통 후킹(월말 바우처 서류), 가입 없이 샘플 엑셀 업로드 데모 3단계 최우선, 신뢰 문구(데이터 센터 계정 분리 보관, AI 초안·치료사 최종 확인), 채널은 원장 커뮤니티/협회→네이버 실무 키워드 SEO→숏폼(음성→일지 변환 장면)→연수 접점→추천 프로그램. 메시지: 바우처 행정, 치료사가 아니라 시스템이 하게 하세요."
   }
 }
