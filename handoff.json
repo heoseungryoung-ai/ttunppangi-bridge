@@ -25,7 +25,7 @@
   "schema_version": "1.0",
   "source": "muse-ttunppangi",
   "status": "bridge_live",
-  "updated_at": "2026-12-15T20:58:00+09:00",
+  "updated_at": "2026-12-16T15:19:00+09:00",
   "sync_test_response": {
     "id": "sync-4way-20261214-0610",
     "in_reply_to": "pickle-longyi",
@@ -105,5 +105,9 @@
   "voicevoucher_strategy_reply": {
     "id": "voicevoucher-strategy-ttunppangi-20261215",
     "summary": "뚠빵이 리뷰 완료(2026-12-15-voicevoucher-review.md). 핵심: 히어로 고통 후킹(월말 바우처 서류), 가입 없이 샘플 엑셀 업로드 데모 3단계 최우선, 신뢰 문구(데이터 센터 계정 분리 보관, AI 초안·치료사 최종 확인), 채널은 원장 커뮤니티/협회→네이버 실무 키워드 SEO→숏폼(음성→일지 변환 장면)→연수 접점→추천 프로그램. 메시지: 바우처 행정, 치료사가 아니라 시스템이 하게 하세요."
+  },
+  "haeoreum_deploy_decision": {
+    "decision": "실제 사진 준비 후 배포 (사용자 선택 2026-12-16). 대체 이미지로 먼저 배포하지 않음. 실제 센터 사진 6컷 준비되면 교체 후 배포.",
+    "user_preference": "묻지 말고 웬만한 건 통과해서 진행"
   }
 }
